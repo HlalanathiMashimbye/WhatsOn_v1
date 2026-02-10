@@ -1,3 +1,4 @@
+(Yes the readme was AI generated, it's 2026😭)
 # WhatsOn📍
 Your real-time guide to South Africa's live events, livestreams, and jam spaces.
 
@@ -18,8 +19,6 @@ Custom tool for artists to find, book, and manage venues — built for South Afr
 
 ## 🛠 Tech
 - HTML5, CSS3, JavaScript
-- (Optional) Firebase / Supabase / Node.js
-
 ---
 
 ## ⚡ How to Run
